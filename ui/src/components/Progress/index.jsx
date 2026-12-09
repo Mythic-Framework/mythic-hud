@@ -56,7 +56,6 @@ const useStyles = makeStyles((theme) => ({
     trackFill: {
         height: '100%',
         background: '#208692',
-        transition: 'width 0.15s ease-out',
         position: 'relative',
         '&::after': {
             content: '""',
